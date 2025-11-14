@@ -1,0 +1,150 @@
+/*reset*/
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color:black
+}
+/*header*/
+header{
+    display:flex;
+    justify-content : space-between ;
+    align-items:center;
+    background: gray;
+    padding:sticky;
+    top :0;
+}
+Header.Logo{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+nav {
+    display: flex;
+    gap: 1rem;
+}
+nav a 
+{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 1rem;
+    border-top: 1px solid white;
+}
+nav a.active {
+    text-decoration: underline;
+}
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+}
+
+/* Hero (banner) */
+.hero {
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: azure;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0,5);
+    padding: 2rem;
+    border-radius: 10px;
+}
+.hero button {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    background: #ff9f43;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+/* Grid de productos */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0,1);
+    text-align: center;
+    padding: 1rem;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+ 
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 2rem auto;
+}
+form input,form textarea {
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+ }
+form button {
+    background: #ff9f43;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+  /* Responsive */
+  @media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #ff9f43;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+    }
+  
+  /* nav a {
+
+}*/
+
+.menu-toggle {
+    display: block;
+}
+   
+  nav.active {
+    display: flex;
+  }
+  }

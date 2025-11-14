@@ -1,0 +1,26 @@
+/*reset*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+/*cuerpo*/
+body{
+    font-family: 'segoe UI', sans-serif;
+    line-height: 1.6;
+    color:#333;
+}
+header{
+    display:flex;
+    justify-content : space-between ;
+    align-items:center;
+    background: #445;
+    padding:sticky;
+    top :0;
+    position:sticky
+}
+Header.Logo{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
